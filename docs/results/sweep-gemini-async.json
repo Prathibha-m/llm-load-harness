@@ -1,0 +1,4976 @@
+[
+  {
+    "summary": {
+      "concurrency": 1,
+      "total": 100,
+      "success": 100,
+      "failure": 0,
+      "error_rate_pct": 0.0,
+      "duration_s": 738.72,
+      "throughput_rps": 0.14,
+      "goodput_rps": 0.14,
+      "latency": {
+        "mean_s": 7.387,
+        "p50_s": 5.321,
+        "p95_s": 17.509,
+        "p99_s": 19.818,
+        "min_s": 0.468,
+        "max_s": 19.818
+      },
+      "tokens": {
+        "total_input": 2192,
+        "total_output": 46070,
+        "input_per_s": 3.0,
+        "output_per_s": 62.4
+      },
+      "errors": {}
+    },
+    "results": [
+      {
+        "success": true,
+        "latency_s": 1.1179153339980985,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.7185854999988806,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 5.321473042000434,
+        "input_tokens": 20,
+        "output_tokens": 180,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 1.649362417003431,
+        "input_tokens": 20,
+        "output_tokens": 51,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 3.062144957999408,
+        "input_tokens": 20,
+        "output_tokens": 114,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 1.95229487499455,
+        "input_tokens": 24,
+        "output_tokens": 65,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 16.685551499998837,
+        "input_tokens": 21,
+        "output_tokens": 955,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 15.460421083997062,
+        "input_tokens": 23,
+        "output_tokens": 971,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 7.315988583002763,
+        "input_tokens": 22,
+        "output_tokens": 331,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 11.01950104199932,
+        "input_tokens": 20,
+        "output_tokens": 560,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 6.753559707998647,
+        "input_tokens": 27,
+        "output_tokens": 766,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 14.847658791004505,
+        "input_tokens": 25,
+        "output_tokens": 1096,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 2.8995250000007218,
+        "input_tokens": 22,
+        "output_tokens": 251,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 10.824756417001481,
+        "input_tokens": 22,
+        "output_tokens": 678,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 18.838616624998394,
+        "input_tokens": 29,
+        "output_tokens": 1073,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 0.5103057500018622,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.8446575839989237,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 3.5047740840018378,
+        "input_tokens": 20,
+        "output_tokens": 137,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 2.7194485410000198,
+        "input_tokens": 20,
+        "output_tokens": 38,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 3.5878163750021486,
+        "input_tokens": 20,
+        "output_tokens": 148,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 2.719973499995831,
+        "input_tokens": 24,
+        "output_tokens": 80,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 15.214105999999447,
+        "input_tokens": 21,
+        "output_tokens": 960,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 14.9311254169952,
+        "input_tokens": 23,
+        "output_tokens": 881,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 11.365418291999958,
+        "input_tokens": 22,
+        "output_tokens": 493,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 10.137823541997932,
+        "input_tokens": 20,
+        "output_tokens": 372,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 8.203681167004106,
+        "input_tokens": 27,
+        "output_tokens": 531,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 5.112108291999903,
+        "input_tokens": 25,
+        "output_tokens": 607,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 2.765651917005016,
+        "input_tokens": 22,
+        "output_tokens": 247,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 10.643764000000374,
+        "input_tokens": 22,
+        "output_tokens": 622,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 19.817689125004108,
+        "input_tokens": 29,
+        "output_tokens": 1453,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 0.47137562499847263,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.49830745899816975,
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 4.880920749994402,
+        "input_tokens": 20,
+        "output_tokens": 194,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 1.9797474169972702,
+        "input_tokens": 20,
+        "output_tokens": 59,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 2.7649853749971953,
+        "input_tokens": 20,
+        "output_tokens": 165,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 1.9449492920030025,
+        "input_tokens": 24,
+        "output_tokens": 56,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 14.542495334004343,
+        "input_tokens": 21,
+        "output_tokens": 759,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 14.810879750002641,
+        "input_tokens": 23,
+        "output_tokens": 935,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 8.333654292000574,
+        "input_tokens": 22,
+        "output_tokens": 316,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 9.932157957999152,
+        "input_tokens": 20,
+        "output_tokens": 535,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 4.9168039159994805,
+        "input_tokens": 27,
+        "output_tokens": 447,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 13.308400499998243,
+        "input_tokens": 25,
+        "output_tokens": 1106,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 2.8665300409993506,
+        "input_tokens": 22,
+        "output_tokens": 262,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 5.647599417003221,
+        "input_tokens": 22,
+        "output_tokens": 411,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 10.531289167003706,
+        "input_tokens": 29,
+        "output_tokens": 912,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 0.7159217500011437,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.718368833004206,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 4.504884750000201,
+        "input_tokens": 20,
+        "output_tokens": 167,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 2.8663046669971664,
+        "input_tokens": 20,
+        "output_tokens": 39,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 3.7749628750025295,
+        "input_tokens": 20,
+        "output_tokens": 151,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 2.269026541005587,
+        "input_tokens": 24,
+        "output_tokens": 83,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 17.728202582999074,
+        "input_tokens": 21,
+        "output_tokens": 1142,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 15.053936584001349,
+        "input_tokens": 23,
+        "output_tokens": 1019,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 10.371518209001806,
+        "input_tokens": 22,
+        "output_tokens": 483,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 8.557506334000209,
+        "input_tokens": 20,
+        "output_tokens": 460,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 4.402613582999038,
+        "input_tokens": 27,
+        "output_tokens": 637,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 14.031059957997059,
+        "input_tokens": 25,
+        "output_tokens": 1188,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 2.4547336250034277,
+        "input_tokens": 22,
+        "output_tokens": 243,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 10.874633916995663,
+        "input_tokens": 22,
+        "output_tokens": 630,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 16.098975957997027,
+        "input_tokens": 29,
+        "output_tokens": 1324,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 0.46968166599981487,
+        "input_tokens": 18,
+        "output_tokens": 1,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.4675695830010227,
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 4.037633250001818,
+        "input_tokens": 20,
+        "output_tokens": 82,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 1.9449082080027438,
+        "input_tokens": 20,
+        "output_tokens": 55,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 2.664687625001534,
+        "input_tokens": 20,
+        "output_tokens": 170,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 2.0449981659985497,
+        "input_tokens": 24,
+        "output_tokens": 85,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 17.158573583998077,
+        "input_tokens": 21,
+        "output_tokens": 1050,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 16.840401666995604,
+        "input_tokens": 23,
+        "output_tokens": 1005,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 9.625327665999066,
+        "input_tokens": 22,
+        "output_tokens": 424,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 10.137481915997341,
+        "input_tokens": 20,
+        "output_tokens": 447,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 6.553106459003175,
+        "input_tokens": 27,
+        "output_tokens": 795,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 13.722368917005952,
+        "input_tokens": 25,
+        "output_tokens": 1158,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 2.353926957999647,
+        "input_tokens": 22,
+        "output_tokens": 261,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 9.831083208999189,
+        "input_tokens": 22,
+        "output_tokens": 464,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 15.97490037499665,
+        "input_tokens": 29,
+        "output_tokens": 1320,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 0.7280121250005323,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.6017647090047831,
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 3.37995079200482,
+        "input_tokens": 20,
+        "output_tokens": 165,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 3.5830857079999987,
+        "input_tokens": 20,
+        "output_tokens": 117,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 4.097214375004114,
+        "input_tokens": 20,
+        "output_tokens": 170,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 2.265037832999951,
+        "input_tokens": 24,
+        "output_tokens": 81,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 17.29324579200329,
+        "input_tokens": 21,
+        "output_tokens": 917,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 17.509473875004915,
+        "input_tokens": 23,
+        "output_tokens": 1222,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 8.602090874999703,
+        "input_tokens": 22,
+        "output_tokens": 403,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 9.523418999997375,
+        "input_tokens": 20,
+        "output_tokens": 485,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 12.162679125001887,
+        "input_tokens": 27,
+        "output_tokens": 1174,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 12.924631250003586,
+        "input_tokens": 25,
+        "output_tokens": 1111,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 1.7407832500030054,
+        "input_tokens": 22,
+        "output_tokens": 234,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 11.36597645800066,
+        "input_tokens": 22,
+        "output_tokens": 652,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 14.950851667003008,
+        "input_tokens": 29,
+        "output_tokens": 1025,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 0.8246882919993368,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.57987529199454,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 3.0992945000034524,
+        "input_tokens": 20,
+        "output_tokens": 112,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 1.6400606250026613,
+        "input_tokens": 20,
+        "output_tokens": 53,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 2.3543155420047697,
+        "input_tokens": 20,
+        "output_tokens": 129,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 2.0624389170043287,
+        "input_tokens": 24,
+        "output_tokens": 103,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 17.598479959000542,
+        "input_tokens": 21,
+        "output_tokens": 1307,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 16.89701037499617,
+        "input_tokens": 23,
+        "output_tokens": 1117,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 7.985393832997943,
+        "input_tokens": 22,
+        "output_tokens": 265,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 8.721115250002185,
+        "input_tokens": 20,
+        "output_tokens": 445,
+        "error": "",
+        "question_index": 9
+      }
+    ]
+  },
+  {
+    "summary": {
+      "concurrency": 5,
+      "total": 100,
+      "success": 100,
+      "failure": 0,
+      "error_rate_pct": 0.0,
+      "duration_s": 149.4,
+      "throughput_rps": 0.67,
+      "goodput_rps": 0.67,
+      "latency": {
+        "mean_s": 7.358,
+        "p50_s": 5.913,
+        "p95_s": 16.396,
+        "p99_s": 17.15,
+        "min_s": 0.501,
+        "max_s": 17.15
+      },
+      "tokens": {
+        "total_input": 2192,
+        "total_output": 46759,
+        "input_per_s": 14.7,
+        "output_per_s": 313.0
+      },
+      "errors": {}
+    },
+    "results": [
+      {
+        "success": true,
+        "latency_s": 1.0443025000058697,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.1943633329938166,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 2.2921599580004113,
+        "input_tokens": 24,
+        "output_tokens": 66,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 3.3381646669949987,
+        "input_tokens": 20,
+        "output_tokens": 137,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 4.1079857500008075,
+        "input_tokens": 20,
+        "output_tokens": 91,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 5.099372915996355,
+        "input_tokens": 20,
+        "output_tokens": 114,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 5.119116959001985,
+        "input_tokens": 27,
+        "output_tokens": 704,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 9.836919082998065,
+        "input_tokens": 22,
+        "output_tokens": 451,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 11.130937082998571,
+        "input_tokens": 20,
+        "output_tokens": 553,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 2.187592834001407,
+        "input_tokens": 22,
+        "output_tokens": 252,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 16.079987291996076,
+        "input_tokens": 21,
+        "output_tokens": 962,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 0.5126706249939161,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 14.679076125001302,
+        "input_tokens": 23,
+        "output_tokens": 828,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 0.6883291249978356,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 2.843486167002993,
+        "input_tokens": 20,
+        "output_tokens": 84,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 2.792438290998689,
+        "input_tokens": 20,
+        "output_tokens": 57,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 7.2359698329964885,
+        "input_tokens": 29,
+        "output_tokens": 909,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 1.8636106249978184,
+        "input_tokens": 24,
+        "output_tokens": 58,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 3.071152667005663,
+        "input_tokens": 20,
+        "output_tokens": 230,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 15.758367875001568,
+        "input_tokens": 25,
+        "output_tokens": 1266,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 11.13769450000109,
+        "input_tokens": 22,
+        "output_tokens": 567,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 9.714071417001833,
+        "input_tokens": 22,
+        "output_tokens": 409,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 7.351555290995748,
+        "input_tokens": 27,
+        "output_tokens": 941,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 9.532999584000208,
+        "input_tokens": 20,
+        "output_tokens": 383,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 14.009461708003073,
+        "input_tokens": 23,
+        "output_tokens": 915,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 16.89495279199764,
+        "input_tokens": 21,
+        "output_tokens": 1301,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 0.8330549579986837,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.7028710419981508,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 7.5207231669992325,
+        "input_tokens": 22,
+        "output_tokens": 285,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 2.0329497500060825,
+        "input_tokens": 20,
+        "output_tokens": 53,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 4.095382833002077,
+        "input_tokens": 20,
+        "output_tokens": 121,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 4.096750709002663,
+        "input_tokens": 20,
+        "output_tokens": 190,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 2.256752207998943,
+        "input_tokens": 24,
+        "output_tokens": 77,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 12.995128333001048,
+        "input_tokens": 22,
+        "output_tokens": 856,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 15.475271124996652,
+        "input_tokens": 25,
+        "output_tokens": 1323,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 3.8954279169993242,
+        "input_tokens": 22,
+        "output_tokens": 354,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 16.401633957997547,
+        "input_tokens": 29,
+        "output_tokens": 1284,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 5.423265792000166,
+        "input_tokens": 27,
+        "output_tokens": 583,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 10.240928166997037,
+        "input_tokens": 20,
+        "output_tokens": 636,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 3.3785245830003987,
+        "input_tokens": 22,
+        "output_tokens": 252,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 16.396220667003945,
+        "input_tokens": 21,
+        "output_tokens": 1327,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 0.7022672080056509,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 17.149816291996103,
+        "input_tokens": 23,
+        "output_tokens": 1167,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 0.6145856660004938,
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 13.301980040996568,
+        "input_tokens": 25,
+        "output_tokens": 1039,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 3.1747039170004427,
+        "input_tokens": 20,
+        "output_tokens": 41,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 4.0622230829976615,
+        "input_tokens": 20,
+        "output_tokens": 188,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 10.750287750001007,
+        "input_tokens": 22,
+        "output_tokens": 600,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 9.216491541999858,
+        "input_tokens": 29,
+        "output_tokens": 766,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 2.244122999996762,
+        "input_tokens": 24,
+        "output_tokens": 78,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 3.7292323330038926,
+        "input_tokens": 20,
+        "output_tokens": 137,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 5.913124708000396,
+        "input_tokens": 27,
+        "output_tokens": 768,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 9.317538209004852,
+        "input_tokens": 22,
+        "output_tokens": 328,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 10.043647541002429,
+        "input_tokens": 20,
+        "output_tokens": 582,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 2.252566167000623,
+        "input_tokens": 22,
+        "output_tokens": 247,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 14.111134874998243,
+        "input_tokens": 21,
+        "output_tokens": 814,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 0.6143817079937435,
+        "input_tokens": 18,
+        "output_tokens": 1,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.674385500002245,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.0243086670016055,
+        "input_tokens": 20,
+        "output_tokens": 40,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 14.993233707995387,
+        "input_tokens": 23,
+        "output_tokens": 890,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 2.5188772919937037,
+        "input_tokens": 20,
+        "output_tokens": 139,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 3.0104066249987227,
+        "input_tokens": 20,
+        "output_tokens": 40,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 13.286634042000514,
+        "input_tokens": 25,
+        "output_tokens": 922,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 2.266149625000253,
+        "input_tokens": 24,
+        "output_tokens": 83,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 11.36691174999578,
+        "input_tokens": 22,
+        "output_tokens": 555,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 15.874294499997632,
+        "input_tokens": 29,
+        "output_tokens": 1173,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 11.056812584,
+        "input_tokens": 22,
+        "output_tokens": 403,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 9.223542916006409,
+        "input_tokens": 20,
+        "output_tokens": 476,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 14.850702916002774,
+        "input_tokens": 21,
+        "output_tokens": 1013,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 13.112141040997813,
+        "input_tokens": 23,
+        "output_tokens": 835,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 2.8592587919993093,
+        "input_tokens": 22,
+        "output_tokens": 278,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 0.6255259579993435,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.7079014580012881,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 4.102778417000081,
+        "input_tokens": 20,
+        "output_tokens": 184,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 12.220855207997374,
+        "input_tokens": 27,
+        "output_tokens": 1000,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 1.977870457994868,
+        "input_tokens": 20,
+        "output_tokens": 52,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 2.6459689999974216,
+        "input_tokens": 20,
+        "output_tokens": 152,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 1.9497916670006816,
+        "input_tokens": 24,
+        "output_tokens": 107,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 10.949452208005823,
+        "input_tokens": 22,
+        "output_tokens": 521,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 14.13041725000221,
+        "input_tokens": 25,
+        "output_tokens": 1170,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 16.361730583004828,
+        "input_tokens": 29,
+        "output_tokens": 1184,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 8.249184915999649,
+        "input_tokens": 20,
+        "output_tokens": 589,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 10.938321000001451,
+        "input_tokens": 22,
+        "output_tokens": 735,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 3.5129192500025965,
+        "input_tokens": 22,
+        "output_tokens": 209,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 9.039870833003079,
+        "input_tokens": 27,
+        "output_tokens": 771,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 15.174605166001129,
+        "input_tokens": 23,
+        "output_tokens": 1002,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 0.5007028749969322,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 16.520390582998516,
+        "input_tokens": 21,
+        "output_tokens": 1004,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 0.5306942090028315,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 3.837777291999373,
+        "input_tokens": 20,
+        "output_tokens": 164,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 3.5153192910001962,
+        "input_tokens": 20,
+        "output_tokens": 51,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 2.178113875001145,
+        "input_tokens": 24,
+        "output_tokens": 96,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 2.4046075829974143,
+        "input_tokens": 20,
+        "output_tokens": 138,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 12.182525291995262,
+        "input_tokens": 25,
+        "output_tokens": 937,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 11.044854250001663,
+        "input_tokens": 22,
+        "output_tokens": 582,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 14.908675499995297,
+        "input_tokens": 29,
+        "output_tokens": 1131,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 9.765990707994206,
+        "input_tokens": 22,
+        "output_tokens": 451,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 13.268082624999806,
+        "input_tokens": 21,
+        "output_tokens": 838,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 10.068556457998056,
+        "input_tokens": 20,
+        "output_tokens": 494,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 13.905316167001729,
+        "input_tokens": 23,
+        "output_tokens": 878,
+        "error": "",
+        "question_index": 7
+      }
+    ]
+  },
+  {
+    "summary": {
+      "concurrency": 10,
+      "total": 100,
+      "success": 100,
+      "failure": 0,
+      "error_rate_pct": 0.0,
+      "duration_s": 83.68,
+      "throughput_rps": 1.2,
+      "goodput_rps": 1.2,
+      "latency": {
+        "mean_s": 7.825,
+        "p50_s": 6.364,
+        "p95_s": 16.769,
+        "p99_s": 29.543,
+        "min_s": 0.514,
+        "max_s": 29.543
+      },
+      "tokens": {
+        "total_input": 2192,
+        "total_output": 47251,
+        "input_per_s": 26.2,
+        "output_per_s": 564.7
+      },
+      "errors": {}
+    },
+    "results": [
+      {
+        "success": true,
+        "latency_s": 1.0804077919965493,
+        "input_tokens": 18,
+        "output_tokens": 1,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 1.247871125000529,
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 2.5445563750035944,
+        "input_tokens": 24,
+        "output_tokens": 79,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 2.712072584006819,
+        "input_tokens": 20,
+        "output_tokens": 108,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 3.738340000003518,
+        "input_tokens": 20,
+        "output_tokens": 91,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 4.085401459000423,
+        "input_tokens": 20,
+        "output_tokens": 203,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 0.8075365839977167,
+        "input_tokens": 18,
+        "output_tokens": 1,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 2.350038457996561,
+        "input_tokens": 22,
+        "output_tokens": 267,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 0.68747904200427,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 6.213258457995835,
+        "input_tokens": 27,
+        "output_tokens": 870,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 5.088559833006002,
+        "input_tokens": 20,
+        "output_tokens": 172,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 3.1036978749980335,
+        "input_tokens": 20,
+        "output_tokens": 227,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 10.43512941699737,
+        "input_tokens": 22,
+        "output_tokens": 450,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 10.534620874997927,
+        "input_tokens": 20,
+        "output_tokens": 517,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 2.157779417000711,
+        "input_tokens": 24,
+        "output_tokens": 83,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 10.652797875001852,
+        "input_tokens": 22,
+        "output_tokens": 397,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 7.9721685420008725,
+        "input_tokens": 20,
+        "output_tokens": 49,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 14.554832374997204,
+        "input_tokens": 23,
+        "output_tokens": 934,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 14.847183457997744,
+        "input_tokens": 25,
+        "output_tokens": 1256,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 2.5571457909973105,
+        "input_tokens": 22,
+        "output_tokens": 263,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 13.37776925000071,
+        "input_tokens": 29,
+        "output_tokens": 909,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 1.015283291999367,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 4.903860499995062,
+        "input_tokens": 27,
+        "output_tokens": 511,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 1.2764446669971221,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 9.773433665999619,
+        "input_tokens": 22,
+        "output_tokens": 420,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 2.0647241249971557,
+        "input_tokens": 20,
+        "output_tokens": 53,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 3.4186799579983926,
+        "input_tokens": 20,
+        "output_tokens": 128,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 10.018815416995494,
+        "input_tokens": 20,
+        "output_tokens": 491,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 1.7738442909976584,
+        "input_tokens": 24,
+        "output_tokens": 85,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 3.0025055830046767,
+        "input_tokens": 20,
+        "output_tokens": 152,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 15.155865207998431,
+        "input_tokens": 21,
+        "output_tokens": 898,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 15.118882708004094,
+        "input_tokens": 23,
+        "output_tokens": 961,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 11.100969457998872,
+        "input_tokens": 22,
+        "output_tokens": 518,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 14.646173292007006,
+        "input_tokens": 25,
+        "output_tokens": 1209,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 29.542745167003886,
+        "input_tokens": 21,
+        "output_tokens": 1035,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 2.5640328750014305,
+        "input_tokens": 22,
+        "output_tokens": 280,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 0.911217790999217,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 1.0253259590026573,
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 15.12978179199854,
+        "input_tokens": 29,
+        "output_tokens": 1003,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 7.190092166994873,
+        "input_tokens": 27,
+        "output_tokens": 500,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 10.430252333993849,
+        "input_tokens": 20,
+        "output_tokens": 616,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 1.5023767079983372,
+        "input_tokens": 20,
+        "output_tokens": 50,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 2.0602012919989647,
+        "input_tokens": 20,
+        "output_tokens": 127,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 3.2255003330064937,
+        "input_tokens": 20,
+        "output_tokens": 77,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 1.278628292006033,
+        "input_tokens": 24,
+        "output_tokens": 70,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 12.646513167004741,
+        "input_tokens": 22,
+        "output_tokens": 788,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 16.457582625000214,
+        "input_tokens": 21,
+        "output_tokens": 967,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 16.69933616599883,
+        "input_tokens": 23,
+        "output_tokens": 1205,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 14.760555500004557,
+        "input_tokens": 25,
+        "output_tokens": 1227,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 12.686665583998547,
+        "input_tokens": 22,
+        "output_tokens": 712,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 2.5631332079938147,
+        "input_tokens": 22,
+        "output_tokens": 243,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 0.926630041001772,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.9479209170021932,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 8.397158291998494,
+        "input_tokens": 27,
+        "output_tokens": 716,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 6.363969500001986,
+        "input_tokens": 25,
+        "output_tokens": 692,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 9.950483084001462,
+        "input_tokens": 20,
+        "output_tokens": 537,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 1.5502817919987137,
+        "input_tokens": 24,
+        "output_tokens": 87,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 3.3740595000053872,
+        "input_tokens": 20,
+        "output_tokens": 109,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 12.042530332997558,
+        "input_tokens": 22,
+        "output_tokens": 725,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 3.5828469170010067,
+        "input_tokens": 20,
+        "output_tokens": 39,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 19.454590291003115,
+        "input_tokens": 29,
+        "output_tokens": 1252,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 15.345821165996313,
+        "input_tokens": 21,
+        "output_tokens": 925,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 5.61596133299463,
+        "input_tokens": 20,
+        "output_tokens": 124,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 17.180566333998286,
+        "input_tokens": 23,
+        "output_tokens": 1009,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 2.561719625002297,
+        "input_tokens": 22,
+        "output_tokens": 260,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 14.777441833997727,
+        "input_tokens": 22,
+        "output_tokens": 592,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 0.9722893329962972,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.532127041995409,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 11.141546082995774,
+        "input_tokens": 22,
+        "output_tokens": 625,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 17.222899207998125,
+        "input_tokens": 29,
+        "output_tokens": 1221,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 10.2360910829957,
+        "input_tokens": 20,
+        "output_tokens": 528,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 1.8461002909971285,
+        "input_tokens": 24,
+        "output_tokens": 87,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 10.96068670800014,
+        "input_tokens": 27,
+        "output_tokens": 953,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 13.438398917001905,
+        "input_tokens": 21,
+        "output_tokens": 693,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 2.5416131250021863,
+        "input_tokens": 20,
+        "output_tokens": 57,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 4.383056291997491,
+        "input_tokens": 20,
+        "output_tokens": 207,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 15.447096667005098,
+        "input_tokens": 23,
+        "output_tokens": 856,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 4.982604000004358,
+        "input_tokens": 20,
+        "output_tokens": 230,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 14.002023666995228,
+        "input_tokens": 25,
+        "output_tokens": 993,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 13.007369915998424,
+        "input_tokens": 22,
+        "output_tokens": 906,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 3.0082117909987574,
+        "input_tokens": 22,
+        "output_tokens": 267,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 5.194709999996121,
+        "input_tokens": 27,
+        "output_tokens": 826,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 13.823094125000353,
+        "input_tokens": 29,
+        "output_tokens": 990,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 0.5137400419989717,
+        "input_tokens": 18,
+        "output_tokens": 1,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.6303097499985597,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.588616875000298,
+        "input_tokens": 20,
+        "output_tokens": 106,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 2.6528072910004994,
+        "input_tokens": 20,
+        "output_tokens": 53,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 2.7603155420001713,
+        "input_tokens": 20,
+        "output_tokens": 124,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 10.338654958999541,
+        "input_tokens": 22,
+        "output_tokens": 537,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 2.4026642499957234,
+        "input_tokens": 24,
+        "output_tokens": 86,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 11.5063302080016,
+        "input_tokens": 20,
+        "output_tokens": 640,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 11.507752416000585,
+        "input_tokens": 22,
+        "output_tokens": 724,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 15.241009042001679,
+        "input_tokens": 23,
+        "output_tokens": 1070,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 16.768691584002227,
+        "input_tokens": 21,
+        "output_tokens": 1039,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 15.261012041999493,
+        "input_tokens": 25,
+        "output_tokens": 1273,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 9.420035750001261,
+        "input_tokens": 22,
+        "output_tokens": 360,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 14.730390541997622,
+        "input_tokens": 29,
+        "output_tokens": 1091,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 9.853628999997454,
+        "input_tokens": 20,
+        "output_tokens": 505,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 13.40436383299675,
+        "input_tokens": 23,
+        "output_tokens": 747,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 14.411727250000695,
+        "input_tokens": 21,
+        "output_tokens": 1095,
+        "error": "",
+        "question_index": 6
+      }
+    ]
+  },
+  {
+    "summary": {
+      "concurrency": 25,
+      "total": 100,
+      "success": 100,
+      "failure": 0,
+      "error_rate_pct": 0.0,
+      "duration_s": 41.49,
+      "throughput_rps": 2.41,
+      "goodput_rps": 2.41,
+      "latency": {
+        "mean_s": 7.819,
+        "p50_s": 7.581,
+        "p95_s": 17.369,
+        "p99_s": 19.185,
+        "min_s": 0.531,
+        "max_s": 19.185
+      },
+      "tokens": {
+        "total_input": 2192,
+        "total_output": 47407,
+        "input_per_s": 52.8,
+        "output_per_s": 1142.6
+      },
+      "errors": {}
+    },
+    "results": [
+      {
+        "success": true,
+        "latency_s": 1.0103051249971031,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 1.0384585829960997,
+        "input_tokens": 18,
+        "output_tokens": 1,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 1.1597894590013311,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.3051875829987694,
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 2.6796249589970103,
+        "input_tokens": 22,
+        "output_tokens": 249,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 2.7199552090023644,
+        "input_tokens": 24,
+        "output_tokens": 81,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 2.8200662079980248,
+        "input_tokens": 24,
+        "output_tokens": 86,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 2.9088673329970334,
+        "input_tokens": 20,
+        "output_tokens": 31,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 3.0096252500006813,
+        "input_tokens": 20,
+        "output_tokens": 144,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 0.5314951670006849,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 3.2796937079983763,
+        "input_tokens": 20,
+        "output_tokens": 71,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 0.560782417000155,
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 3.3850750839992543,
+        "input_tokens": 20,
+        "output_tokens": 43,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 3.6677791249967413,
+        "input_tokens": 20,
+        "output_tokens": 129,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 2.8885147090040846,
+        "input_tokens": 22,
+        "output_tokens": 300,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 5.113455457998498,
+        "input_tokens": 20,
+        "output_tokens": 122,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 1.9701324999987264,
+        "input_tokens": 24,
+        "output_tokens": 84,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 2.8319999590021325,
+        "input_tokens": 20,
+        "output_tokens": 60,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 3.0635323749957024,
+        "input_tokens": 20,
+        "output_tokens": 162,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 3.7289692080012173,
+        "input_tokens": 20,
+        "output_tokens": 136,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 6.998323583000456,
+        "input_tokens": 27,
+        "output_tokens": 853,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 3.1553668750057113,
+        "input_tokens": 22,
+        "output_tokens": 219,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 0.9954188330011675,
+        "input_tokens": 18,
+        "output_tokens": 1,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 3.8842017909992137,
+        "input_tokens": 27,
+        "output_tokens": 507,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 9.303729999999632,
+        "input_tokens": 20,
+        "output_tokens": 488,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 0.8918422919959994,
+        "input_tokens": 20,
+        "output_tokens": 32,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 0.9566287089983234,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 10.591193790998659,
+        "input_tokens": 20,
+        "output_tokens": 490,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 10.593652374998783,
+        "input_tokens": 22,
+        "output_tokens": 465,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 10.614915875004954,
+        "input_tokens": 22,
+        "output_tokens": 416,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 11.923237916998914,
+        "input_tokens": 22,
+        "output_tokens": 547,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 3.1148210410028696,
+        "input_tokens": 20,
+        "output_tokens": 82,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 2.228599583002506,
+        "input_tokens": 24,
+        "output_tokens": 83,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 4.642458791000536,
+        "input_tokens": 20,
+        "output_tokens": 191,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 14.050708375005343,
+        "input_tokens": 23,
+        "output_tokens": 782,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 14.063555250002537,
+        "input_tokens": 22,
+        "output_tokens": 832,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 14.07347937499435,
+        "input_tokens": 25,
+        "output_tokens": 1140,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 0.6814510000040173,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 7.8294082499996875,
+        "input_tokens": 29,
+        "output_tokens": 959,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 0.8248160830044071,
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 11.325612874999933,
+        "input_tokens": 20,
+        "output_tokens": 616,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 16.275222667005437,
+        "input_tokens": 29,
+        "output_tokens": 1371,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 16.275711916001455,
+        "input_tokens": 21,
+        "output_tokens": 966,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 15.376759875005519,
+        "input_tokens": 25,
+        "output_tokens": 1252,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 13.775264416995924,
+        "input_tokens": 29,
+        "output_tokens": 1094,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 11.14290216700465,
+        "input_tokens": 22,
+        "output_tokens": 536,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 17.368798832998436,
+        "input_tokens": 23,
+        "output_tokens": 993,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 2.6760658330022125,
+        "input_tokens": 20,
+        "output_tokens": 145,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 3.152648416995362,
+        "input_tokens": 20,
+        "output_tokens": 79,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 2.6715408750023926,
+        "input_tokens": 24,
+        "output_tokens": 85,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 14.722986791995936,
+        "input_tokens": 23,
+        "output_tokens": 966,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 3.622576541994931,
+        "input_tokens": 20,
+        "output_tokens": 145,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 18.56229891700059,
+        "input_tokens": 27,
+        "output_tokens": 1065,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 0.5880279580014758,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 6.951394957999582,
+        "input_tokens": 27,
+        "output_tokens": 878,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 15.536743208002008,
+        "input_tokens": 21,
+        "output_tokens": 933,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 19.184897207996983,
+        "input_tokens": 21,
+        "output_tokens": 1354,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 0.9953613329998916,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 7.580955833000189,
+        "input_tokens": 22,
+        "output_tokens": 332,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 8.146370041002228,
+        "input_tokens": 20,
+        "output_tokens": 378,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 2.619213582998782,
+        "input_tokens": 22,
+        "output_tokens": 339,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 1.6407645839935867,
+        "input_tokens": 20,
+        "output_tokens": 45,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 17.345832958002575,
+        "input_tokens": 22,
+        "output_tokens": 449,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 16.178458290996787,
+        "input_tokens": 25,
+        "output_tokens": 1297,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 10.83828533400083,
+        "input_tokens": 22,
+        "output_tokens": 411,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 2.6045507499948144,
+        "input_tokens": 24,
+        "output_tokens": 84,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 2.7787253330025123,
+        "input_tokens": 20,
+        "output_tokens": 145,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 0.7106370000037714,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 3.7447882920023403,
+        "input_tokens": 20,
+        "output_tokens": 198,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 2.163337167003192,
+        "input_tokens": 22,
+        "output_tokens": 236,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 1.7865197909995914,
+        "input_tokens": 20,
+        "output_tokens": 42,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 13.506834624997282,
+        "input_tokens": 23,
+        "output_tokens": 925,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 1.8615232079973794,
+        "input_tokens": 20,
+        "output_tokens": 63,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 7.702938000002177,
+        "input_tokens": 27,
+        "output_tokens": 823,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 16.170942207994813,
+        "input_tokens": 21,
+        "output_tokens": 1021,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 5.931178500002716,
+        "input_tokens": 27,
+        "output_tokens": 491,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 9.670316499999899,
+        "input_tokens": 20,
+        "output_tokens": 454,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 2.032555459001742,
+        "input_tokens": 24,
+        "output_tokens": 84,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 14.039256042000488,
+        "input_tokens": 25,
+        "output_tokens": 1178,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 12.22460258299543,
+        "input_tokens": 22,
+        "output_tokens": 620,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 9.916873499998474,
+        "input_tokens": 22,
+        "output_tokens": 444,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 4.388071207999019,
+        "input_tokens": 20,
+        "output_tokens": 239,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 10.868813917004445,
+        "input_tokens": 22,
+        "output_tokens": 630,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 9.038521875001607,
+        "input_tokens": 20,
+        "output_tokens": 474,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 13.001978041997063,
+        "input_tokens": 23,
+        "output_tokens": 705,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 10.009188667005219,
+        "input_tokens": 22,
+        "output_tokens": 400,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 8.530227415998525,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 9.210747832999914,
+        "input_tokens": 29,
+        "output_tokens": 817,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 15.893872874999943,
+        "input_tokens": 21,
+        "output_tokens": 978,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 18.117029332999664,
+        "input_tokens": 29,
+        "output_tokens": 1248,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 14.945447582998895,
+        "input_tokens": 25,
+        "output_tokens": 1193,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 11.543453999998746,
+        "input_tokens": 22,
+        "output_tokens": 532,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 15.226676958001917,
+        "input_tokens": 29,
+        "output_tokens": 1259,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 14.202076000001398,
+        "input_tokens": 21,
+        "output_tokens": 986,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 14.752812291000737,
+        "input_tokens": 23,
+        "output_tokens": 825,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 13.800616625005205,
+        "input_tokens": 25,
+        "output_tokens": 1335,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 11.34800870899926,
+        "input_tokens": 22,
+        "output_tokens": 520,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 11.15685216699785,
+        "input_tokens": 20,
+        "output_tokens": 649,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 15.956211749995418,
+        "input_tokens": 23,
+        "output_tokens": 1076,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 17.386586333006562,
+        "input_tokens": 21,
+        "output_tokens": 1142,
+        "error": "",
+        "question_index": 6
+      }
+    ]
+  },
+  {
+    "summary": {
+      "concurrency": 50,
+      "total": 100,
+      "success": 100,
+      "failure": 0,
+      "error_rate_pct": 0.0,
+      "duration_s": 26.05,
+      "throughput_rps": 3.84,
+      "goodput_rps": 3.84,
+      "latency": {
+        "mean_s": 7.75,
+        "p50_s": 7.819,
+        "p95_s": 16.576,
+        "p99_s": 23.094,
+        "min_s": 0.489,
+        "max_s": 23.094
+      },
+      "tokens": {
+        "total_input": 2192,
+        "total_output": 45988,
+        "input_per_s": 84.1,
+        "output_per_s": 1765.1
+      },
+      "errors": {}
+    },
+    "results": [
+      {
+        "success": true,
+        "latency_s": 0.9974692499963567,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.0137709579939838,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.016688042000169,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 1.0536024579996592,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 1.1155033339964575,
+        "input_tokens": 18,
+        "output_tokens": 1,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 1.1021347499990952,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 1.2144167499936884,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.2471757079983945,
+        "input_tokens": 20,
+        "output_tokens": 37,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 1.7956730000005336,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.8389862500043819,
+        "input_tokens": 20,
+        "output_tokens": 55,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 2.046551833002013,
+        "input_tokens": 20,
+        "output_tokens": 118,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 0.7751932499959366,
+        "input_tokens": 18,
+        "output_tokens": 1,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 2.8243034160041134,
+        "input_tokens": 22,
+        "output_tokens": 258,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 2.8270428749965504,
+        "input_tokens": 24,
+        "output_tokens": 61,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 2.833183792005002,
+        "input_tokens": 24,
+        "output_tokens": 81,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 2.905947874998674,
+        "input_tokens": 24,
+        "output_tokens": 88,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 2.9391258749965345,
+        "input_tokens": 22,
+        "output_tokens": 263,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 1.9466615000055754,
+        "input_tokens": 24,
+        "output_tokens": 84,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 3.026282540995453,
+        "input_tokens": 20,
+        "output_tokens": 53,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 0.6452898329953314,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 2.2070843750043423,
+        "input_tokens": 22,
+        "output_tokens": 261,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 3.492387749996851,
+        "input_tokens": 20,
+        "output_tokens": 63,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 3.5791547499975422,
+        "input_tokens": 20,
+        "output_tokens": 149,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 3.7550719999999274,
+        "input_tokens": 20,
+        "output_tokens": 128,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 3.7645424169968464,
+        "input_tokens": 20,
+        "output_tokens": 155,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 4.0354923750055605,
+        "input_tokens": 20,
+        "output_tokens": 69,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 4.239525832999789,
+        "input_tokens": 20,
+        "output_tokens": 172,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 4.240433082995878,
+        "input_tokens": 20,
+        "output_tokens": 145,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 4.512444250001863,
+        "input_tokens": 20,
+        "output_tokens": 145,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 4.700947709003231,
+        "input_tokens": 27,
+        "output_tokens": 695,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 0.8257230419985717,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.7799265830035438,
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 2.578461791999871,
+        "input_tokens": 20,
+        "output_tokens": 142,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 5.4111413749997155,
+        "input_tokens": 27,
+        "output_tokens": 522,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 3.0446539999975357,
+        "input_tokens": 24,
+        "output_tokens": 70,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 2.6353192500027944,
+        "input_tokens": 22,
+        "output_tokens": 300,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 4.051448458005325,
+        "input_tokens": 20,
+        "output_tokens": 177,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 2.60335333400144,
+        "input_tokens": 20,
+        "output_tokens": 63,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 3.0340265420018113,
+        "input_tokens": 24,
+        "output_tokens": 89,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 3.6350606249980046,
+        "input_tokens": 20,
+        "output_tokens": 96,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 7.8953340419975575,
+        "input_tokens": 22,
+        "output_tokens": 244,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 7.981869333001669,
+        "input_tokens": 20,
+        "output_tokens": 338,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 3.5148038749975967,
+        "input_tokens": 20,
+        "output_tokens": 130,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 4.761034291994292,
+        "input_tokens": 27,
+        "output_tokens": 584,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 0.48865658399881795,
+        "input_tokens": 18,
+        "output_tokens": 1,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 0.6080813749940717,
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 8.819235625000147,
+        "input_tokens": 20,
+        "output_tokens": 476,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 7.818622584003606,
+        "input_tokens": 27,
+        "output_tokens": 1004,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 2.8021532499988098,
+        "input_tokens": 22,
+        "output_tokens": 217,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 9.913868542003911,
+        "input_tokens": 22,
+        "output_tokens": 408,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 9.913904791006644,
+        "input_tokens": 22,
+        "output_tokens": 335,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 1.7436305829978664,
+        "input_tokens": 20,
+        "output_tokens": 59,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 1.7308570419991156,
+        "input_tokens": 24,
+        "output_tokens": 76,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 10.328145125000447,
+        "input_tokens": 20,
+        "output_tokens": 456,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 9.337214166997,
+        "input_tokens": 20,
+        "output_tokens": 398,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 10.513681000003999,
+        "input_tokens": 27,
+        "output_tokens": 937,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 10.638672791996214,
+        "input_tokens": 29,
+        "output_tokens": 834,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 2.549562957996386,
+        "input_tokens": 20,
+        "output_tokens": 163,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 10.989902959001483,
+        "input_tokens": 22,
+        "output_tokens": 519,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 10.015658459000406,
+        "input_tokens": 22,
+        "output_tokens": 455,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 11.902873292005097,
+        "input_tokens": 22,
+        "output_tokens": 509,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 9.254313917001127,
+        "input_tokens": 20,
+        "output_tokens": 51,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 12.098328250001941,
+        "input_tokens": 25,
+        "output_tokens": 884,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 5.960992166001233,
+        "input_tokens": 27,
+        "output_tokens": 591,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 9.367337834002683,
+        "input_tokens": 22,
+        "output_tokens": 473,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 12.962390207998396,
+        "input_tokens": 25,
+        "output_tokens": 927,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 11.149189959003706,
+        "input_tokens": 22,
+        "output_tokens": 548,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 9.519050708004215,
+        "input_tokens": 20,
+        "output_tokens": 464,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 5.723765208997065,
+        "input_tokens": 20,
+        "output_tokens": 59,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 13.945815874998516,
+        "input_tokens": 22,
+        "output_tokens": 936,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 12.955249874998117,
+        "input_tokens": 23,
+        "output_tokens": 774,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 14.318307249995996,
+        "input_tokens": 22,
+        "output_tokens": 780,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 14.659169833001215,
+        "input_tokens": 25,
+        "output_tokens": 1178,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 15.015599500002281,
+        "input_tokens": 23,
+        "output_tokens": 1025,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 15.093503000003693,
+        "input_tokens": 23,
+        "output_tokens": 993,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 13.99537812500057,
+        "input_tokens": 25,
+        "output_tokens": 925,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 9.586937000000034,
+        "input_tokens": 20,
+        "output_tokens": 526,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 15.990539874997921,
+        "input_tokens": 21,
+        "output_tokens": 1034,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 16.462551249998796,
+        "input_tokens": 29,
+        "output_tokens": 1330,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 16.47228920800262,
+        "input_tokens": 23,
+        "output_tokens": 950,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 16.480927000004158,
+        "input_tokens": 29,
+        "output_tokens": 1234,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 13.020657833003497,
+        "input_tokens": 25,
+        "output_tokens": 1192,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 15.524258083998575,
+        "input_tokens": 21,
+        "output_tokens": 1033,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 16.57554162499582,
+        "input_tokens": 21,
+        "output_tokens": 1060,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 8.68487583300157,
+        "input_tokens": 29,
+        "output_tokens": 829,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 12.893184209002357,
+        "input_tokens": 22,
+        "output_tokens": 598,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 8.787464832996193,
+        "input_tokens": 22,
+        "output_tokens": 528,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 17.901925041005597,
+        "input_tokens": 21,
+        "output_tokens": 1026,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 14.95509270799812,
+        "input_tokens": 21,
+        "output_tokens": 993,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 14.206219291001617,
+        "input_tokens": 29,
+        "output_tokens": 990,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 13.62870741700317,
+        "input_tokens": 22,
+        "output_tokens": 735,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 17.205482042001677,
+        "input_tokens": 29,
+        "output_tokens": 1317,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 11.163111417001346,
+        "input_tokens": 20,
+        "output_tokens": 571,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 14.201329499999702,
+        "input_tokens": 25,
+        "output_tokens": 1184,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 16.094224374995974,
+        "input_tokens": 21,
+        "output_tokens": 933,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 11.269984167003713,
+        "input_tokens": 22,
+        "output_tokens": 714,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 13.783616415996221,
+        "input_tokens": 23,
+        "output_tokens": 801,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 14.961686624999857,
+        "input_tokens": 21,
+        "output_tokens": 961,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 19.45501258299919,
+        "input_tokens": 23,
+        "output_tokens": 1101,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 23.09425166699657,
+        "input_tokens": 23,
+        "output_tokens": 980,
+        "error": "",
+        "question_index": 7
+      }
+    ]
+  },
+  {
+    "summary": {
+      "concurrency": 100,
+      "total": 100,
+      "success": 100,
+      "failure": 0,
+      "error_rate_pct": 0.0,
+      "duration_s": 23.28,
+      "throughput_rps": 4.3,
+      "goodput_rps": 4.3,
+      "latency": {
+        "mean_s": 8.092,
+        "p50_s": 8.638,
+        "p95_s": 17.248,
+        "p99_s": 23.255,
+        "min_s": 1.076,
+        "max_s": 23.255
+      },
+      "tokens": {
+        "total_input": 2192,
+        "total_output": 44436,
+        "input_per_s": 94.2,
+        "output_per_s": 1909.0
+      },
+      "errors": {}
+    },
+    "results": [
+      {
+        "success": true,
+        "latency_s": 1.075598291005008,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 1.119945500002359,
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.1199689580025733,
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.1198728339950321,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 1.1858245830007945,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.253244708001148,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 1.2921534580018488,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 1.3081231250034762,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.4240919170042616,
+        "input_tokens": 18,
+        "output_tokens": 7,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 1.447192041996459,
+        "input_tokens": 20,
+        "output_tokens": 59,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 1.4762625000003027,
+        "input_tokens": 20,
+        "output_tokens": 51,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 1.4977955840004142,
+        "input_tokens": 20,
+        "output_tokens": 28,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 1.551660625002114,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.6290965829975903,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.7002844580056262,
+        "input_tokens": 18,
+        "output_tokens": 11,
+        "error": "",
+        "question_index": 1
+      },
+      {
+        "success": true,
+        "latency_s": 1.6978945410010056,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 1.9509056660026545,
+        "input_tokens": 24,
+        "output_tokens": 79,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 1.9998826250011916,
+        "input_tokens": 20,
+        "output_tokens": 45,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 2.02301612500014,
+        "input_tokens": 18,
+        "output_tokens": 2,
+        "error": "",
+        "question_index": 0
+      },
+      {
+        "success": true,
+        "latency_s": 2.175441999999748,
+        "input_tokens": 20,
+        "output_tokens": 63,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 2.3354591250026715,
+        "input_tokens": 20,
+        "output_tokens": 22,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 2.437618666997878,
+        "input_tokens": 20,
+        "output_tokens": 126,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 2.479107708000811,
+        "input_tokens": 20,
+        "output_tokens": 55,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 2.6709120829982567,
+        "input_tokens": 20,
+        "output_tokens": 114,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 2.737699541998154,
+        "input_tokens": 22,
+        "output_tokens": 261,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 2.759422415998415,
+        "input_tokens": 20,
+        "output_tokens": 34,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 2.9307715830000234,
+        "input_tokens": 24,
+        "output_tokens": 81,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 2.999007624996011,
+        "input_tokens": 20,
+        "output_tokens": 65,
+        "error": "",
+        "question_index": 3
+      },
+      {
+        "success": true,
+        "latency_s": 3.109798249999585,
+        "input_tokens": 22,
+        "output_tokens": 252,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 3.1623382500038133,
+        "input_tokens": 20,
+        "output_tokens": 131,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 3.1855021250012214,
+        "input_tokens": 24,
+        "output_tokens": 53,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 3.2168247500012512,
+        "input_tokens": 24,
+        "output_tokens": 82,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 3.29979845899652,
+        "input_tokens": 22,
+        "output_tokens": 285,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 3.322383709004498,
+        "input_tokens": 22,
+        "output_tokens": 319,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 3.4811051659999066,
+        "input_tokens": 20,
+        "output_tokens": 137,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 3.575559458004136,
+        "input_tokens": 20,
+        "output_tokens": 116,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 3.984601708005357,
+        "input_tokens": 22,
+        "output_tokens": 227,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 4.0189444170027855,
+        "input_tokens": 24,
+        "output_tokens": 59,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 4.027932750002947,
+        "input_tokens": 20,
+        "output_tokens": 147,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 4.202791042000172,
+        "input_tokens": 24,
+        "output_tokens": 86,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 4.215517625001667,
+        "input_tokens": 20,
+        "output_tokens": 42,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 4.387609083998541,
+        "input_tokens": 22,
+        "output_tokens": 266,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 4.426303249994817,
+        "input_tokens": 20,
+        "output_tokens": 158,
+        "error": "",
+        "question_index": 2
+      },
+      {
+        "success": true,
+        "latency_s": 4.567729124995822,
+        "input_tokens": 20,
+        "output_tokens": 134,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 4.774618499999633,
+        "input_tokens": 20,
+        "output_tokens": 160,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 4.9525303749978775,
+        "input_tokens": 20,
+        "output_tokens": 225,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 5.4266614579973975,
+        "input_tokens": 27,
+        "output_tokens": 564,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 6.8942099579944625,
+        "input_tokens": 27,
+        "output_tokens": 588,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 6.875150250001752,
+        "input_tokens": 27,
+        "output_tokens": 522,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 7.801724915996601,
+        "input_tokens": 27,
+        "output_tokens": 546,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 8.637672541997745,
+        "input_tokens": 27,
+        "output_tokens": 867,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 8.77106674999959,
+        "input_tokens": 29,
+        "output_tokens": 1033,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 8.943928082997445,
+        "input_tokens": 29,
+        "output_tokens": 847,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 8.939326624997193,
+        "input_tokens": 20,
+        "output_tokens": 380,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 9.213174333999632,
+        "input_tokens": 27,
+        "output_tokens": 641,
+        "error": "",
+        "question_index": 10
+      },
+      {
+        "success": true,
+        "latency_s": 9.268650375001016,
+        "input_tokens": 22,
+        "output_tokens": 402,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 9.406614125000488,
+        "input_tokens": 24,
+        "output_tokens": 80,
+        "error": "",
+        "question_index": 5
+      },
+      {
+        "success": true,
+        "latency_s": 10.064832999996725,
+        "input_tokens": 22,
+        "output_tokens": 278,
+        "error": "",
+        "question_index": 12
+      },
+      {
+        "success": true,
+        "latency_s": 10.043300499994075,
+        "input_tokens": 20,
+        "output_tokens": 147,
+        "error": "",
+        "question_index": 4
+      },
+      {
+        "success": true,
+        "latency_s": 10.066878916004498,
+        "input_tokens": 20,
+        "output_tokens": 530,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 10.055705209000735,
+        "input_tokens": 20,
+        "output_tokens": 465,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 10.157836999998835,
+        "input_tokens": 20,
+        "output_tokens": 467,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 10.172576666998793,
+        "input_tokens": 22,
+        "output_tokens": 372,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 10.226495000002615,
+        "input_tokens": 20,
+        "output_tokens": 537,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 10.584402333995968,
+        "input_tokens": 22,
+        "output_tokens": 433,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 11.007710833000601,
+        "input_tokens": 22,
+        "output_tokens": 526,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 11.14893087499513,
+        "input_tokens": 20,
+        "output_tokens": 558,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 11.362734208996699,
+        "input_tokens": 20,
+        "output_tokens": 534,
+        "error": "",
+        "question_index": 9
+      },
+      {
+        "success": true,
+        "latency_s": 11.43700729199918,
+        "input_tokens": 22,
+        "output_tokens": 537,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 11.458596333002788,
+        "input_tokens": 22,
+        "output_tokens": 631,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 11.685999082998023,
+        "input_tokens": 22,
+        "output_tokens": 415,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 12.018919583999377,
+        "input_tokens": 22,
+        "output_tokens": 551,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 12.501370750003844,
+        "input_tokens": 22,
+        "output_tokens": 604,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 12.636987500001851,
+        "input_tokens": 22,
+        "output_tokens": 720,
+        "error": "",
+        "question_index": 8
+      },
+      {
+        "success": true,
+        "latency_s": 12.962910040994757,
+        "input_tokens": 22,
+        "output_tokens": 745,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 13.135503666999284,
+        "input_tokens": 21,
+        "output_tokens": 735,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 13.312518667000404,
+        "input_tokens": 23,
+        "output_tokens": 710,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 14.080559292000544,
+        "input_tokens": 25,
+        "output_tokens": 969,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 14.08055633299955,
+        "input_tokens": 22,
+        "output_tokens": 606,
+        "error": "",
+        "question_index": 13
+      },
+      {
+        "success": true,
+        "latency_s": 15.177417500002775,
+        "input_tokens": 25,
+        "output_tokens": 1156,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 15.168204082998272,
+        "input_tokens": 23,
+        "output_tokens": 830,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 15.164138082996942,
+        "input_tokens": 25,
+        "output_tokens": 1073,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 15.166626790996816,
+        "input_tokens": 23,
+        "output_tokens": 883,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 15.25677195800381,
+        "input_tokens": 25,
+        "output_tokens": 944,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 15.29620050000085,
+        "input_tokens": 25,
+        "output_tokens": 1151,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 15.326185917001567,
+        "input_tokens": 21,
+        "output_tokens": 684,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 15.350795332997222,
+        "input_tokens": 25,
+        "output_tokens": 1131,
+        "error": "",
+        "question_index": 11
+      },
+      {
+        "success": true,
+        "latency_s": 15.498698290997709,
+        "input_tokens": 29,
+        "output_tokens": 1189,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 15.574445208003453,
+        "input_tokens": 23,
+        "output_tokens": 956,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 15.571175083001435,
+        "input_tokens": 21,
+        "output_tokens": 954,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 15.644306208996568,
+        "input_tokens": 21,
+        "output_tokens": 1004,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 15.80433875000017,
+        "input_tokens": 23,
+        "output_tokens": 1097,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 16.350417250003375,
+        "input_tokens": 21,
+        "output_tokens": 998,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 16.421757208998315,
+        "input_tokens": 23,
+        "output_tokens": 893,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 17.246858667000197,
+        "input_tokens": 21,
+        "output_tokens": 1072,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 17.248226499999873,
+        "input_tokens": 23,
+        "output_tokens": 954,
+        "error": "",
+        "question_index": 7
+      },
+      {
+        "success": true,
+        "latency_s": 17.632947165999212,
+        "input_tokens": 29,
+        "output_tokens": 1461,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 17.664204208995216,
+        "input_tokens": 29,
+        "output_tokens": 1336,
+        "error": "",
+        "question_index": 14
+      },
+      {
+        "success": true,
+        "latency_s": 17.703251500002807,
+        "input_tokens": 21,
+        "output_tokens": 1082,
+        "error": "",
+        "question_index": 6
+      },
+      {
+        "success": true,
+        "latency_s": 23.25487087500369,
+        "input_tokens": 29,
+        "output_tokens": 999,
+        "error": "",
+        "question_index": 14
+      }
+    ]
+  }
+]

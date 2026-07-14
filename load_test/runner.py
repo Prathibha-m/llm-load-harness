@@ -1,0 +1,291 @@
+"""
+Usage (from repo root):
+
+  # Single run: 100 requests at concurrency 20
+  python -m load_test.runner --requests 100 --concurrency 20
+
+  # Sweep across concurrency levels to find the break point
+  python -m load_test.runner --requests 50 --sweep
+
+  # Save raw per-request data for post-analysis
+  python -m load_test.runner --requests 200 --concurrency 50 --output results.json
+"""
+
+import argparse
+import asyncio
+import json
+import statistics
+import time
+from collections import Counter
+from dataclasses import asdict, dataclass
+from typing import List, Optional
+
+from llm import LLM
+from load_test.workload import QUESTIONS, SYSTEM_PROMPT
+
+SWEEP_LEVELS = [1, 5, 10, 25, 50, 100]
+
+# Provider names only. The class is imported lazily in _provider() so running
+# one provider never requires another's SDK to be installed. To add a provider:
+# implement the llm.LLM contract, then register its name here.
+PROVIDERS = ("gemini",)
+
+
+def _provider(name: str) -> LLM:
+    if name == "gemini":
+        from llm.gemini import Gemini
+        return Gemini()
+    raise ValueError(f"unknown provider: {name!r}")
+
+
+@dataclass
+class Result:
+    success: bool
+    latency_s: float
+    input_tokens: int = 0
+    output_tokens: int = 0
+    thinking_tokens: int = 0
+    error: str = ""
+    question_index: int = 0
+
+
+async def _send(
+    llm: LLM,
+    sem: asyncio.Semaphore,
+    question: str,
+    q_idx: int,
+    temperature: float,
+    out: List[Result],
+) -> None:
+    async with sem:
+        t0 = time.perf_counter()
+        try:
+            resp = await llm.complete(SYSTEM_PROMPT, question, temperature)
+            out.append(Result(
+                success=True,
+                latency_s=time.perf_counter() - t0,
+                input_tokens=resp.input_tokens,
+                output_tokens=resp.output_tokens,
+                thinking_tokens=resp.thinking_tokens,
+                question_index=q_idx,
+            ))
+        except Exception as exc:
+            # The summary buckets failures by the text before the first ':' (see
+            # summarize). Fold the HTTP status into that label so an overload run
+            # separates 429 (quota) from 503 (unavailable) from 400 (bad request)
+            # instead of lumping every 4xx under "ClientError". google-genai's
+            # APIError subclasses carry .code (the status); timeouts and
+            # ModelDeclinedError have none and fall back to the class name alone.
+            code = getattr(exc, "code", None)
+            label = type(exc).__name__ + (f"({code})" if code is not None else "")
+            out.append(Result(
+                success=False,
+                latency_s=time.perf_counter() - t0,
+                error=f"{label}: {str(exc)[:300]}",
+                question_index=q_idx,
+            ))
+
+
+async def _run(
+    provider: str, total: int, concurrency: int, temperature: float
+) -> tuple[List[Result], float]:
+    llm = _provider(provider)
+    sem = asyncio.Semaphore(concurrency)
+    results: List[Result] = []
+
+    t0 = time.perf_counter()
+    await asyncio.gather(*[
+        _send(llm, sem, QUESTIONS[i % len(QUESTIONS)], i % len(QUESTIONS), temperature, results)
+        for i in range(total)
+    ])
+    return results, time.perf_counter() - t0
+
+
+def _percentile(sorted_vals: List[float], p: int) -> Optional[float]:
+    if not sorted_vals:
+        return None
+    idx = min(int(len(sorted_vals) * p / 100), len(sorted_vals) - 1)
+    return round(sorted_vals[idx], 3)
+
+
+def _fmt_pct(v: Optional[float]) -> str:
+    """Right-align a percentile for the sweep table; show '—' when a level had
+    zero successes (its percentiles are None) instead of crashing the whole
+    table on a None format spec."""
+    return f"{'—' if v is None else v:>7}"
+
+
+def summarize(results: List[Result], duration_s: float, concurrency: int) -> dict:
+    ok = [r for r in results if r.success]
+    bad = [r for r in results if not r.success]
+    latencies = sorted(r.latency_s for r in ok)
+    # Success-only percentiles suffer survivor bias at a break point: a
+    # ReadTimeout lands at the 60s ceiling and a shed 429 may return fast, so
+    # dropping failures from the tail makes a collapsing run look *better*.
+    # Track latency over all attempted requests too (failures at their measured
+    # latency). The two coincide at 0 errors and diverge exactly when it matters.
+    attempted_latencies = sorted(r.latency_s for r in results)
+
+    # Tally failures by label (text before the first ':' — see _send, which folds
+    # the HTTP status into that prefix). dict(Counter(...)), not a bare Counter, so
+    # the summary keeps a plain-dict repr/JSON shape and first-seen key order.
+    error_counts = dict(Counter(r.error.split(":")[0] for r in bad))
+
+    total_in = sum(r.input_tokens for r in ok)
+    total_out = sum(r.output_tokens for r in ok)
+    total_think = sum(r.thinking_tokens for r in ok)
+
+    return {
+        "concurrency": concurrency,
+        "total": len(results),
+        "success": len(ok),
+        "failure": len(bad),
+        "error_rate_pct": round(100 * len(bad) / len(results), 2) if results else 0,
+        "duration_s": round(duration_s, 2),
+        # throughput_rps = attempted (incl. failures); goodput_rps = successes
+        # only. They diverge at the break point — where attempted RPS stays flat
+        # while goodput collapses — which a single attempted figure would hide.
+        "throughput_rps": round(len(results) / duration_s, 2),
+        "goodput_rps": round(len(ok) / duration_s, 2),
+        # `latency` is successes-only (what a served prompt experienced);
+        # `attempted_latency` includes failures (the survivor-bias-free tail).
+        "latency": {
+            "mean_s": round(statistics.mean(latencies), 3) if latencies else None,
+            "p50_s": _percentile(latencies, 50),
+            "p95_s": _percentile(latencies, 95),
+            "p99_s": _percentile(latencies, 99),
+            "min_s": round(min(latencies), 3) if latencies else None,
+            "max_s": round(max(latencies), 3) if latencies else None,
+        },
+        "attempted_latency": {
+            "p50_s": _percentile(attempted_latencies, 50),
+            "p95_s": _percentile(attempted_latencies, 95),
+            "p99_s": _percentile(attempted_latencies, 99),
+        },
+        "tokens": {
+            "total_input": total_in,
+            "total_output": total_out,
+            # Thinking tokens are billed but excluded from output_per_s; kept
+            # separate so generation cost is never understated by answer-only
+            # throughput (2.5 Flash reports them in thoughts_token_count).
+            "total_thinking": total_think,
+            "input_per_s": round(total_in / duration_s, 1),
+            "output_per_s": round(total_out / duration_s, 1),
+            "thinking_per_s": round(total_think / duration_s, 1),
+        },
+        "errors": error_counts,
+    }
+
+
+def _print_summary(s: dict) -> None:
+    L = s["latency"]
+    T = s["tokens"]
+    print(f"\n{'─'*58}")
+    print(f"  concurrency={s['concurrency']}   {s['success']}/{s['total']} ok   {s['error_rate_pct']}% errors")
+    print(f"  duration={s['duration_s']}s   goodput={s['goodput_rps']} rps   (attempted={s['throughput_rps']} rps)")
+    print(f"  latency  mean={L['mean_s']}s  p50={L['p50_s']}s  p95={L['p95_s']}s  p99={L['p99_s']}s")
+    if s["failure"]:
+        A = s["attempted_latency"]
+        print(f"  attempted (incl. {s['failure']} fail)  p50={A['p50_s']}s  p95={A['p95_s']}s  p99={A['p99_s']}s")
+    print(f"  tokens/s {T['input_per_s']} in / {T['output_per_s']} out / {T['thinking_per_s']} think (billed, not in out)")
+    if s["errors"]:
+        print(f"  errors   {s['errors']}")
+    print(f"{'─'*58}")
+
+
+def _print_sweep_table(summaries: List[dict], provider: str) -> None:
+    print(f"\n{'='*75}")
+    print(f"  Sweep summary — {provider}")
+    print(f"{'='*75}")
+    print(f"  {'conc':>6}  {'gp/s':>7}  {'p50':>7}  {'p95':>7}  {'p99':>7}  {'err%':>6}  errors  (gp/s = goodput, successes only)")
+    print(f"  {'─'*6}  {'─'*7}  {'─'*7}  {'─'*7}  {'─'*7}  {'─'*6}  {'─'*20}")
+    for s in summaries:
+        L = s["latency"]
+        errs = ", ".join(f"{k}×{v}" for k, v in s["errors"].items()) or "—"
+        print(
+            f"  {s['concurrency']:>6}  {s['goodput_rps']:>7}  "
+            f"{_fmt_pct(L['p50_s'])}  {_fmt_pct(L['p95_s'])}  {_fmt_pct(L['p99_s'])}  "
+            f"{s['error_rate_pct']:>5}%  {errs}"
+        )
+    print(f"{'='*75}\n")
+
+
+def _write_results(all_raw: List[dict], path: str) -> None:
+    """Persist raw per-request data. Called *before* the sweep table prints: the
+    data is expensive to collect and the table is just a view of it, so a
+    formatting error in the table must not discard a whole run's results.
+
+    Output shape: a JSON array when there's more than one entry (a --sweep — one
+    object per concurrency level) and a single bare object for a one-shot run.
+    The flip is intentional: it keeps each one-shot file byte-comparable with the
+    committed docs/results/ceiling/conc*.json examples (objects), while a sweep
+    stays a list. Consumers should branch on isinstance(data, list)."""
+    with open(path, "w") as f:
+        json.dump(all_raw if len(all_raw) > 1 else all_raw[0], f, indent=2)
+    print(f"Results written → {path}")
+
+
+def _parse_args() -> argparse.Namespace:
+    ap = argparse.ArgumentParser(description="Load test an LLM provider")
+    ap.add_argument("--provider", choices=sorted(PROVIDERS), default="gemini",
+                    help="Which LLM provider to test (default: gemini)")
+    ap.add_argument("--requests", type=int, default=100,
+                    help="Total requests per run (default: 100)")
+    ap.add_argument("--concurrency", type=int, default=10,
+                    help="Max concurrent requests (default: 10)")
+    ap.add_argument("--temperature", type=float, default=0.7,
+                    help="Generation temperature (default: 0.7)")
+    ap.add_argument("--sweep", action="store_true",
+                    help=f"Run at concurrency levels {SWEEP_LEVELS} and print comparison table")
+    ap.add_argument("--output", type=str,
+                    help="Write full JSON results here "
+                         "(a JSON array for --sweep, a single object otherwise)")
+    args = ap.parse_args()
+
+    # Reject degenerate inputs up front: --requests 0 would print a fake
+    # all-zero summary, and --concurrency 0 makes Semaphore(0) block forever.
+    if args.requests < 1:
+        ap.error("--requests must be >= 1")
+    if not args.sweep and args.concurrency < 1:
+        ap.error("--concurrency must be >= 1")
+    if not 0.0 <= args.temperature <= 2.0:
+        ap.error("--temperature must be between 0.0 and 2.0")
+    return args
+
+
+def _run_level(args: argparse.Namespace, concurrency: int) -> tuple[dict, Optional[dict]]:
+    """Run one concurrency level end-to-end: execute, summarize, print. Returns
+    (summary, raw); raw is the per-request payload only when --output is set, so
+    we don't pay asdict() over thousands of results when nothing will read it."""
+    print(f"\nRunning {args.requests} requests @ concurrency={concurrency} …")
+    results, duration = asyncio.run(_run(args.provider, args.requests, concurrency, args.temperature))
+    summary = summarize(results, duration, concurrency)
+    _print_summary(summary)
+    raw = {"summary": summary, "results": [asdict(r) for r in results]} if args.output else None
+    return summary, raw
+
+
+def main() -> None:
+    args = _parse_args()
+
+    # A single run is just a one-level sweep; unify so the loop body lives once.
+    # (In sweep mode --concurrency is ignored — we always walk the full ladder.)
+    levels = SWEEP_LEVELS if args.sweep else [args.concurrency]
+
+    summaries: List[dict] = []
+    all_raw: List[dict] = []
+    for level in levels:
+        summary, raw = _run_level(args, level)
+        summaries.append(summary)
+        if raw is not None:
+            all_raw.append(raw)
+
+    # Persist before the table so a formatting error can't discard the data.
+    if args.output:
+        _write_results(all_raw, args.output)
+    if args.sweep:
+        _print_sweep_table(summaries, args.provider)
+
+
+if __name__ == "__main__":
+    main()
