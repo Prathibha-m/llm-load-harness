@@ -4,8 +4,12 @@ Usage (from repo root):
   # Single run: 100 requests at concurrency 20
   python -m load_test.runner --requests 100 --concurrency 20
 
-  # Sweep across concurrency levels to find the break point
+  # Sweep fixed concurrency levels to see the shape of the curve
   python -m load_test.runner --requests 50 --sweep
+
+  # Converge on the breaking point: double concurrency until unhealthy,
+  # then binary-search the bracket
+  python -m load_test.runner --requests 100 --adaptive
 
   # Save raw per-request data for post-analysis
   python -m load_test.runner --requests 200 --concurrency 50 --output results.json
@@ -14,6 +18,7 @@ Usage (from repo root):
 import argparse
 import asyncio
 import json
+import math
 import statistics
 import time
 from collections import Counter
@@ -36,6 +41,55 @@ def _provider(name: str) -> LLM:
         from llm.gemini import Gemini
         return Gemini()
     raise ValueError(f"unknown provider: {name!r}")
+
+
+class KneeSearch:
+    """Bracket-then-binary-search for the concurrency where the provider stops
+    being healthy. A fixed sweep enumerates levels and shows the curve's shape;
+    this instead *converges* on the breaking point in O(log cap) probes:
+    double from `start` until a probe is unhealthy (or `cap` is reached), then
+    binary-search the (highest-healthy, lowest-unhealthy] bracket until it is
+    within `resolution` (relative to the unhealthy edge).
+
+    Pure decision logic — the caller runs the probe and reports back via
+    observe(), so this is unit-testable without a provider. Assumes health is
+    monotone in concurrency; a flaky level can mislead any bisection, which is
+    why the caller should give each probe enough requests to be trustworthy."""
+
+    def __init__(self, start: int, cap: int, resolution: float = 0.1):
+        if start < 1:
+            raise ValueError(f"start must be >= 1; got {start}")
+        if cap < start:
+            raise ValueError(f"cap must be >= start; got cap={cap}, start={start}")
+        self.lo: Optional[int] = None   # highest concurrency observed healthy
+        self.hi: Optional[int] = None   # lowest concurrency observed unhealthy
+        self._next: Optional[int] = start
+        self._cap = cap
+        self._resolution = resolution
+
+    def next_probe(self) -> Optional[int]:
+        """Concurrency to probe next, or None when the search is finished."""
+        return self._next
+
+    def observe(self, concurrency: int, healthy: bool) -> None:
+        if healthy:
+            self.lo = concurrency if self.lo is None else max(self.lo, concurrency)
+        else:
+            self.hi = concurrency if self.hi is None else min(self.hi, concurrency)
+        self._next = self._plan()
+
+    def _plan(self) -> Optional[int]:
+        if self.hi is None:
+            # Bracketing: everything so far is healthy. Double until cap.
+            if self.lo >= self._cap:
+                return None  # healthy at cap — no breaking point found
+            return min(self.lo * 2, self._cap)
+        # Binary search. lo may still be None when even the first probe was
+        # unhealthy — the knee is below `start`, so search down toward 1.
+        lo = self.lo or 0
+        if self.hi - lo <= max(1, math.ceil(self._resolution * self.hi)):
+            return None  # bracket is tight enough
+        return (lo + self.hi) // 2
 
 
 @dataclass
@@ -237,9 +291,18 @@ def _parse_args() -> argparse.Namespace:
                     help="Generation temperature (default: 0.7)")
     ap.add_argument("--sweep", action="store_true",
                     help=f"Run at concurrency levels {SWEEP_LEVELS} and print comparison table")
+    ap.add_argument("--adaptive", action="store_true",
+                    help="Converge on the breaking point instead of enumerating levels: "
+                         "double concurrency from --concurrency until a level exceeds "
+                         "--max-error-rate (or hits --max-concurrency), then binary-search "
+                         "the bracket")
+    ap.add_argument("--max-concurrency", type=int, default=1024,
+                    help="Adaptive mode: stop bracketing at this concurrency (default: 1024)")
+    ap.add_argument("--max-error-rate", type=float, default=1.0,
+                    help="Adaptive mode: a level is unhealthy above this error %% (default: 1.0)")
     ap.add_argument("--output", type=str,
                     help="Write full JSON results here "
-                         "(a JSON array for --sweep, a single object otherwise)")
+                         "(a JSON array for --sweep/--adaptive, a single object otherwise)")
     args = ap.parse_args()
 
     # Reject degenerate inputs up front: --requests 0 would print a fake
@@ -250,41 +313,81 @@ def _parse_args() -> argparse.Namespace:
         ap.error("--concurrency must be >= 1")
     if not 0.0 <= args.temperature <= 2.0:
         ap.error("--temperature must be between 0.0 and 2.0")
+    if args.sweep and args.adaptive:
+        ap.error("--sweep and --adaptive are mutually exclusive")
+    if args.adaptive:
+        if args.max_concurrency < args.concurrency:
+            ap.error("--max-concurrency must be >= --concurrency (the starting probe)")
+        if not 0.0 <= args.max_error_rate <= 100.0:
+            ap.error("--max-error-rate must be between 0 and 100")
     return args
 
 
-def _run_level(args: argparse.Namespace, concurrency: int) -> tuple[dict, Optional[dict]]:
+def _run_level(
+    args: argparse.Namespace, concurrency: int, total: int
+) -> tuple[dict, Optional[dict]]:
     """Run one concurrency level end-to-end: execute, summarize, print. Returns
     (summary, raw); raw is the per-request payload only when --output is set, so
     we don't pay asdict() over thousands of results when nothing will read it."""
-    print(f"\nRunning {args.requests} requests @ concurrency={concurrency} …")
-    results, duration = asyncio.run(_run(args.provider, args.requests, concurrency, args.temperature))
+    print(f"\nRunning {total} requests @ concurrency={concurrency} …")
+    results, duration = asyncio.run(_run(args.provider, total, concurrency, args.temperature))
     summary = summarize(results, duration, concurrency)
     _print_summary(summary)
     raw = {"summary": summary, "results": [asdict(r) for r in results]} if args.output else None
     return summary, raw
 
 
+def _print_knee_verdict(search: KneeSearch, max_error_rate: float) -> None:
+    print(f"\n{'='*75}")
+    if search.hi is None:
+        print(f"  No breaking point found: healthy (≤{max_error_rate}% errors) up to "
+              f"concurrency {search.lo}. Raise --max-concurrency to push further.")
+    elif search.lo is None:
+        print(f"  Unhealthy at the lowest probe: concurrency {search.hi} already "
+              f"exceeds {max_error_rate}% errors.")
+    else:
+        print(f"  Breaking point bracketed: healthy at concurrency {search.lo}, "
+              f"unhealthy at {search.hi} (>{max_error_rate}% errors).")
+    print(f"{'='*75}\n")
+
+
 def main() -> None:
     args = _parse_args()
 
-    # A single run is just a one-level sweep; unify so the loop body lives once.
-    # (In sweep mode --concurrency is ignored — we always walk the full ladder.)
-    levels = SWEEP_LEVELS if args.sweep else [args.concurrency]
-
     summaries: List[dict] = []
     all_raw: List[dict] = []
-    for level in levels:
-        summary, raw = _run_level(args, level)
+
+    def run_and_record(level: int, total: int) -> dict:
+        summary, raw = _run_level(args, level, total)
         summaries.append(summary)
         if raw is not None:
             all_raw.append(raw)
+        return summary
+
+    search: Optional[KneeSearch] = None
+    if args.adaptive:
+        search = KneeSearch(start=args.concurrency, cap=args.max_concurrency)
+        while (level := search.next_probe()) is not None:
+            # An under-sampled probe lies: a level needs ≥ ~2 waves of work to
+            # warm the pool and produce a trustworthy error rate, and a wrong
+            # health verdict misdirects the whole bisection. Scale N with the
+            # probe; --requests is the floor.
+            summary = run_and_record(level, max(args.requests, 2 * level))
+            search.observe(level, summary["error_rate_pct"] <= args.max_error_rate)
+    else:
+        # A single run is just a one-level sweep; unify so the loop body lives
+        # once. (In sweep mode --concurrency is ignored — full ladder always.)
+        levels = SWEEP_LEVELS if args.sweep else [args.concurrency]
+        for level in levels:
+            run_and_record(level, args.requests)
 
     # Persist before the table so a formatting error can't discard the data.
     if args.output:
         _write_results(all_raw, args.output)
-    if args.sweep:
+    if args.sweep or args.adaptive:
         _print_sweep_table(summaries, args.provider)
+    if search is not None:
+        _print_knee_verdict(search, args.max_error_rate)
 
 
 if __name__ == "__main__":

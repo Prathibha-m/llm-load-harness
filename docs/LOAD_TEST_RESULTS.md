@@ -175,6 +175,7 @@ appear in any future run that has failures.
 | Per-request 60s timeout | A hung connection otherwise holds a concurrency slot forever and silently throttles a batch | A legitimately-slow thinking generation would be cut (none were, in these runs) |
 | `asyncio.Semaphore`, all tasks enqueued upfront (closed-loop) | Models the batch-report use case: fixed prompt pool, drain to completion | Does **not** model open-loop arrival; can't show backlog growth |
 | Varied 3-tier prompt bank | Defeats caching; exposes the output-length tail | A single aggregate p95 is less meaningful |
+| Adaptive knee search (`--adaptive`) alongside the fixed sweep | Bracket-then-binary-search *converges* on the breaking point in O(log cap) probes; a fixed ladder only shows the curve's shape and can straddle the knee | Assumes health is monotone in concurrency; error-rate criterion won't see a graceful-queue collapse (that needs the open-loop mode) |
 | `--provider` registry + lazy imports | Apples-to-apples cross-vendor runs; one provider never requires another's SDK | Slightly more CLI/registry surface |
 | Goodput reported alongside attempted throughput | The two diverge at a break point; a single attempted figure hides a collapse | Two numbers to read |
 
@@ -216,10 +217,14 @@ appear in any future run that has failures.
 
 ## 7. What I'd do before production
 
-- **Find the real knee.** Push concurrency past 400 with large N (≥ 5× conc) and
-  a warm pool until 429s or a latency cliff appear; characterize the failure mode
-  (graceful queue vs. shed). We've shown ≥26 RPS is reachable; the ceiling is the
-  open question.
+- **Find the real knee.** The harness now has an adaptive mode for exactly this
+  (`--adaptive`): bracket by doubling concurrency until a level exceeds
+  `--max-error-rate`, then binary-search the bracket — converging on the
+  breaking point in O(log cap) probes instead of enumerating a fixed ladder.
+  The committed runs predate it; the search itself (past conc 400, warm pool,
+  N scaled to the probe) is still unrun. When it lands, characterize the
+  failure mode (graceful queue vs. shed). We've shown ≥26 RPS is reachable;
+  the ceiling is the open question.
 - **Set the connection pool deliberately.** `GEMINI_MAX_CONNECTIONS` ≈ peak
   concurrency. The default would silently cap throughput at ~2× below potential.
 - **Add an open-loop (steady arrival-rate) mode** to the harness to find where

@@ -96,7 +96,7 @@ def test_run_level_uses_explicit_concurrency(monkeypatch):
         output=None,
     )
 
-    summary, raw = runner._run_level(args, concurrency=5)
+    summary, raw = runner._run_level(args, concurrency=5, total=1)
 
     assert seen == [5]
     assert summary["concurrency"] == 5

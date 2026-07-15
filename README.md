@@ -42,8 +42,12 @@ export GOOGLE_CLOUD_PROJECT="your-gcp-project"
 # Single run: 100 requests at concurrency 20
 python -m load_test.runner --requests 100 --concurrency 20
 
-# Sweep concurrency levels [1, 5, 10, 25, 50, 100]
+# Sweep fixed concurrency levels [1, 5, 10, 25, 50, 100]
 python -m load_test.runner --sweep --requests 100
+
+# Converge on the breaking point: double concurrency until error rate exceeds
+# --max-error-rate, then binary-search the bracket
+python -m load_test.runner --adaptive --requests 100
 
 # Persist raw per-request data
 python -m load_test.runner --requests 200 --concurrency 50 --output results.json
@@ -61,6 +65,11 @@ Vertex setup details (auth, region, and the two knobs that matter):
 - **Connection pool is a first-class knob** (`GEMINI_MAX_CONNECTIONS`).
   Keep-alive is raised to match max connections; sizing it to the offered
   concurrency doubled measured throughput with no request-path change.
+- **Adaptive knee search, not just fixed levels.** `--adaptive` brackets by
+  doubling concurrency until a level turns unhealthy, then binary-searches the
+  bracket — converging on the breaking point in O(log cap) probes where a
+  fixed sweep only enumerates. Requests per probe scale with concurrency so an
+  under-sampled level can't misdirect the bisection.
 - **Goodput vs attempted throughput** are reported separately — they diverge
   exactly at a break point, where a single attempted-RPS figure hides collapse.
   Survivor-bias-free `attempted_latency` percentiles ride along for runs with
@@ -95,8 +104,8 @@ Run the tests with `pytest`.
 - Open-loop (steady arrival-rate) mode — the closed-loop drain can't show
   backlog divergence, which is the real production failure mode.
 - `thinking_budget` 0-vs-default A/B: latency, p95 tail, and $/request delta.
-- Push past concurrency 400 with large N until the real knee appears; classify
-  the failure mode (graceful queue vs shed).
+- Run the adaptive knee search past concurrency 400 against live Vertex until
+  the real knee appears; classify the failure mode (graceful queue vs shed).
 - A second provider head-to-head through the same registry.
 - 30–60 min soak for leaks and quota-refill behavior.
 
