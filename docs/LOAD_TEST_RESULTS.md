@@ -5,7 +5,7 @@ load, model-specific findings, decisions/tradeoffs, and what I'd want before
 signing off on this path for production.
 
 > **Honesty note up front:** these numbers characterize the *client + Vertex*
-> path end-to-end. The most important lesson from this exercise is that the first
+> path end-to-end. The most important lesson from this project is that the first
 > two "ceilings" we measured were **artifacts of the client, not Vertex** — and
 > finding that took deliberately attacking our own results (see §6). The numbers
 > below are from the corrected harness; the headline is that a single

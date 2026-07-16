@@ -109,10 +109,11 @@ Run the tests with `pytest`.
 - A second provider head-to-head through the same registry.
 - 30–60 min soak for leaks and quota-refill behavior.
 
-## Provenance
+## Motivation
 
-This project began life as a hiring take-home exercise (add a Gemini provider
-to a small multi-provider system and prove it holds up at production scale). I
-kept pulling the thread well past the assignment. All code in this repo — the
-provider, the harness, the tests, and the analysis — is mine; the original
-exercise scaffold is not included.
+Vendor rate-limit docs tell you what you're *allowed* to push; they don't tell
+you what your client can actually sustain, or what breaks first when you try.
+I built this to answer that with evidence — and the headline finding above
+(both initial "ceilings" were my own client, not the API) is exactly why the
+measurement instrument has to be built and distrusted before the numbers mean
+anything.
