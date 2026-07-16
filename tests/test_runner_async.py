@@ -53,3 +53,20 @@ async def test_send_records_status_aware_failure():
     assert not results[0].success
     assert results[0].question_index == 4
     assert results[0].error == "RuntimeError(429): quota exhausted"
+
+
+@pytest.mark.asyncio
+async def test_send_records_openai_status_code_failure():
+    class RateLimitedLLM:
+        async def complete(self, system_prompt, question, temperature):
+            error = RuntimeError("too many requests")
+            error.status_code = 429
+            raise error
+
+    results = []
+
+    await runner._send(
+        RateLimitedLLM(), asyncio.Semaphore(1), "question", 4, 0.7, results
+    )
+
+    assert results[0].error == "RuntimeError(429): too many requests"

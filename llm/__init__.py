@@ -3,6 +3,7 @@ from .llm import LLM
 __all__ = [
     'LLM',
     'Gemini',
+    'OpenAIResponses',
 ]
 
 
@@ -14,4 +15,7 @@ def __getattr__(name):
     if name == "Gemini":
         from .gemini import Gemini
         return Gemini
+    if name == "OpenAIResponses":
+        from .openai import OpenAIResponses
+        return OpenAIResponses
     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")

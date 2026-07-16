@@ -33,13 +33,16 @@ SWEEP_LEVELS = [1, 5, 10, 25, 50, 100]
 # Provider names only. The class is imported lazily in _provider() so running
 # one provider never requires another's SDK to be installed. To add a provider:
 # implement the llm.LLM contract, then register its name here.
-PROVIDERS = ("gemini",)
+PROVIDERS = ("gemini", "openai")
 
 
 def _provider(name: str) -> LLM:
     if name == "gemini":
         from llm.gemini import Gemini
         return Gemini()
+    if name == "openai":
+        from llm.openai import OpenAIResponses
+        return OpenAIResponses()
     raise ValueError(f"unknown provider: {name!r}")
 
 
@@ -130,7 +133,7 @@ async def _send(
             # instead of lumping every 4xx under "ClientError". google-genai's
             # APIError subclasses carry .code (the status); timeouts and
             # ModelDeclinedError have none and fall back to the class name alone.
-            code = getattr(exc, "code", None)
+            code = getattr(exc, "code", None) or getattr(exc, "status_code", None)
             label = type(exc).__name__ + (f"({code})" if code is not None else "")
             out.append(Result(
                 success=False,
@@ -152,7 +155,11 @@ async def _run(
         _send(llm, sem, QUESTIONS[i % len(QUESTIONS)], i % len(QUESTIONS), temperature, results)
         for i in range(total)
     ])
-    return results, time.perf_counter() - t0
+    duration_s = time.perf_counter() - t0
+    close = getattr(llm, "aclose", None)
+    if close is not None:
+        await close()
+    return results, duration_s
 
 
 def _percentile(sorted_vals: List[float], p: int) -> Optional[float]:

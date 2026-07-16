@@ -1,9 +1,10 @@
 # llm-load-harness
 
 An async load-testing harness for LLM inference, with a production-grade
-**Gemini 2.5 Flash on Vertex AI** provider. Built to answer one question with
-evidence instead of vibes: *how much traffic can a single client actually push
-through this model, and what breaks first?*
+**Gemini 2.5 Flash on Vertex AI** provider plus an **OpenAI Responses API**
+provider for GPT/Codex coding models. Built to answer one question with evidence
+instead of vibes: *how much traffic can a single client actually push through
+this model, and what breaks first?*
 
 **Headline finding:** the first two throughput "ceilings" I measured were
 artifacts of my own client, not Vertex — and finding that inverted the
@@ -56,6 +57,9 @@ python -m load_test.runner --requests 200 --concurrency 50 --output results.json
 Vertex setup details (auth, region, and the two knobs that matter):
 [`docs/GEMINI_SETUP.md`](docs/GEMINI_SETUP.md)
 
+OpenAI setup details, including Codex-model runs through the Responses API:
+[`docs/OPENAI_SETUP.md`](docs/OPENAI_SETUP.md)
+
 ## Design notes
 
 - **Native async client, never `to_thread`.** The provider contract requires a
@@ -91,7 +95,7 @@ Vertex setup details (auth, region, and the two knobs that matter):
 ## Layout
 
 ```
-llm/            provider contract + Gemini (Vertex AI) implementation
+llm/            provider contract + Gemini/OpenAI implementations
 load_test/      runner (sweeps, metrics, error taxonomy) + prompt bank
 tests/          unit tests (mocked SDK — no network, no GCP project needed)
 docs/           findings write-up, setup guide, raw results data
